@@ -61,7 +61,7 @@ active_lobbies = {}
 
 GIRL_BANNER_URL = "https://media.discordapp.net/attachments/1526778933419311252/1585641038847017082/Gemini_Generated_Image_79aabc86c0acbd3f.jpeg?ex=6b2e66cb&is=6b2d154b&hm=1f33dcc39c2794513573ae2fa8aabcf268002fc53abf776d666faafb8821962b&format=webp"
 MEDIA_BANNER_URL = "https://media.discordapp.net/attachments/1563682634364620901/1563703757529948220/-__.png?ex=6ade981c&is=6add469c&hm=39903753b615cdf3ab443c3af7de91f1d99f31a173f04e9d7490fd81b0e6521d&=&format=webp&quality=lossless&width=2048&height=729"
-TICKET_BANNER_URL = ""https://media.discordapp.net/attachments/1563682634364620901/1563701608842395709/10f9150f-0111-4c5f-a55d-c6d8601a2023.png?ex=6ade961b&is=6add449b&hm=55967f58dec7d2e892a83c470adb740f2ca043fefa8d7245466995c0095e6825&=&format=webp&quality=lossless"
+TICKET_BANNER_URL = "https://media.discordapp.net/attachments/1563682634364620901/1563701608842395709/10f9150f-0111-4c5f-a55d-c6d8601a2023.png?ex=6ade961b&is=6add449b&hm=55967f58dec7d2e892a83c470adb740f2ca043fefa8d7245466995c0095e6825&=&format=webp&quality=lossless"
 INFO_BANNER_URL = "https://media.discordapp.net/attachments/1563682634364620901/1563701182965481624/c7dbd822-c8b1-4090-817f-7041ce511c83.png?ex=6ade95b6&is=6add4436&hm=397f7e93d10f6ccda3acd3abc566cfc94e5e36ced2be1ed2e9ac9f8008a65502&=&format=webp&quality=lossless"
 VOICE_BANNER_URL = ""  # Немесе өзіңіздің сурет сілтемеңіз
 STAFF_ROLE_IDS = [
