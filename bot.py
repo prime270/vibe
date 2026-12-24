@@ -43,9 +43,9 @@ intents.voice_states = True
 intents.moderation = True
 intents.guilds = True
 
-AUTO_ROLE_ID = 1532847437125783805
-WELCOME_CHANNEL_ID = 1532839708105900124
-LEVEL_CHANNEL_ID = 1542652618734575738
+AUTO_ROLE_ID = 1512166971192639518
+WELCOME_CHANNEL_ID = 1510710229438828674
+LEVEL_CHANNEL_ID = 1550477713750499419
 
 CLAN_LOG_CHANNEL_ID = 1558250408617443398 
 SERVER_LOG_CHANNEL_ID = 1548371780035543144 
@@ -63,12 +63,12 @@ GIRL_BANNER_URL = "https://cdn.discordapp.com/attachments/1544309714962227230/15
 MEDIA_BANNER_URL = "https://media.discordapp.net/attachments/1563682634364620901/1563703757529948220/-__.png?ex=6ade981c&is=6add469c&hm=39903753b615cdf3ab443c3af7de91f1d99f31a173f04e9d7490fd81b0e6521d&=&format=webp&quality=lossless&width=2048&height=729"
 TICKET_BANNER_URL = ""https://media.discordapp.net/attachments/1563682634364620901/1563701608842395709/10f9150f-0111-4c5f-a55d-c6d8601a2023.png?ex=6ade961b&is=6add449b&hm=55967f58dec7d2e892a83c470adb740f2ca043fefa8d7245466995c0095e6825&=&format=webp&quality=lossless"
 INFO_BANNER_URL = "https://media.discordapp.net/attachments/1563682634364620901/1563701182965481624/c7dbd822-c8b1-4090-817f-7041ce511c83.png?ex=6ade95b6&is=6add4436&hm=397f7e93d10f6ccda3acd3abc566cfc94e5e36ced2be1ed2e9ac9f8008a65502&=&format=webp&quality=lossless"
-VOICE_BANNER_URL = "https://media.discordapp.net/attachments/1563682634364620901/1563702289066369024/629c21bb-a4da-4324-863f-700e2e8e868a.png?ex=6ade96bd&is=6add453d&hm=16d183fb3abd030179d9cd447de9abd16af3426409a972bf16a98dd1374d14fd&=&format=webp&quality=lossless"  # Немесе өзіңіздің сурет сілтемеңіз
+VOICE_BANNER_URL = ""  # Немесе өзіңіздің сурет сілтемеңіз
 STAFF_ROLE_IDS = [
     1548371779548876907, 1548371779548876904, 1548371779548876903,
     1548371779544813606, 1548371779544813607, 1548371779544813605 
 ]
-GIRL_STAFF_ROLE_IDS = [1548371779548876907, 1548371779548876904, 1548371779544813607]
+GIRL_STAFF_ROLE_IDS = [1510643980117868676, 1510635963284459621, 1511063504931520522]
 MEDIA_STAFF_ROLE_IDS = [1548371779548876902, 1548371779548876907, 1548371779548876904]
 
 MEDIA_ROLE_ID = 1548371779544813603
@@ -1577,13 +1577,12 @@ async def send_girl_ticket(ctx):
     await ctx.send(embed=img_embed)
     text_embed = discord.Embed(
         description=(
-            "<a:132078whitespaceheart:1562454784387317920> **Роль Девушка**\n\n"
-            "<a:a_pink_dot:1562471740410560532> Нажмите кнопку ниже, чтобы создать тикет для верификации и получения роли Девушка\n\n"
-            "<a:15770animatedarrowyellow:1562455396814290994> **Информация**\n"
-            "<a:a_pink_dot:1562471740410560532> Создайте тикет для верификации\n"
-            "<a:a_pink_dot:1562471740410560532> Предоставьте доказательства\n"
-            "<a:a_pink_dot:1562471740410560532> Модераторы рассмотрят ваш запрос\n\n"
-            "<a:15770animatedarrowyellow:1562455396814290994> Чтобы получить роль, откройте тикет или обратитесь к администрации сервера."
+            "<a:n_:1585641655690854420>**Роль Девушка**\n\n"
+            "<a:Zoom:1585640740543930450> Нажмите кнопку ниже, чтобы создать тикет для верификации и получения роли Девушка.\n"
+            "<a:n_:1585641655690854420> Информация
+            "<a:Zoom:1585640740543930450> Создайте тикет для верификации\n"
+            "<a:Zoom:1585640740543930450> Предоставьте доказательства\n"
+            "<a:Zoom:1585640740543930450>  Модераторы рассмотрят ваш запрос"
         ),
         color=discord.Color.from_rgb(255, 105, 180)
     )
